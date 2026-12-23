@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Faufil</title>
+  <meta name="description" content="Une aiguille, un fil rouge, un monde à recoudre. Jeu d’action 3D dans le navigateur.">
+  <meta name="theme-color" content="#0b2429">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d2a30'/%3E%3Cpath d='M26 5 11 21' stroke='%23e8edf2' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M10 22c-6 5 3 8 7 4s9-3 9 1' stroke='%23e5202b' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <canvas id="view" aria-label="Faufil, jeu d’action en 3D"></canvas>
+  <div id="ui"></div>
+  <p id="boot" style="position:fixed;inset:0;display:grid;place-content:center;font:700 22px sans-serif;color:#d7e6e6;background:#0b2429">On enfile l’aiguille…</p>
+  <noscript>Faufil a besoin de JavaScript.</noscript>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
